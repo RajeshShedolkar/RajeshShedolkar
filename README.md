@@ -2,7 +2,7 @@
 
  Golang, Python & Rust | System Design |AI Systems|
 
-  Currently working on **high-scale backend systems focused on reliability, performance, and correctness. transaction management, ledger systems, Kafka event flows, and saga-based architectures**.
+  Working on **high-scale backend systems focused on reliability, performance, and correctness. transaction management, Kafka event flows, and saga-based architectures**.
 
 ---
 
